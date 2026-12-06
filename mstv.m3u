@@ -549,6 +549,9 @@ plugin://script.module.horus?action=play&id=3097d7e7ff0fe414711ee067a841168b6f56
 #EXTINF:-1 tvg-logo="https://github.com/pruebastv/DLtvmios/blob/main/dazn-la-liga-v2.png?raw=true" group-title="LaLiga" tvg-id="DAZN LaLiga FHD", DAZN LaLiga HD
 plugin://script.module.horus?action=play&id=819b5627494a7830591ed7b995268315edcc7d0a
 
+#EXTINF:-1 tvg-logo="https://github.com/pruebastv/DLtvmios/blob/main/skysports-laliga.png?raw=true" group-title="Xtras" tvg-id="Sky Sports LaLiga FHD", Sky Sports LaLiga FHD
+plugin://script.module.horus?action=play&id=c3d5194c79b869262d3eb62f8f9fcea1f567cd6a
+
 #EXTINF:-1 tvg-logo="https://github.com/pruebastv/DLtvmios/blob/main/dazn-la-liga-v2.png?raw=true" group-title="LaLiga" tvg-id="DAZN LaLiga FHD", DAZN LaLiga FHD 6
 plugin://script.module.horus?action=play&id=599fb52eba4bd937b2029210bdeca9f1a34a32da
 
